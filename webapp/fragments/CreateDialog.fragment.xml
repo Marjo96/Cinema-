@@ -1,0 +1,45 @@
+<c:FragmentDefinition xmlns="sap.m"
+    xmlns:c="sap.ui.core"
+    xmlns:form="sap.ui.layout.form">
+
+    <Dialog id="createDialog" title="Create New Cinema">
+        <content>
+            <form:SimpleForm id="simpleFormCreateCinema" editable="true"
+                layout="ResponsiveGridLayout"
+                labelSpanXL="3" labelSpanL="3" labelSpanM="3" labelSpanS="12"
+                adjustLabelSpan="false"
+                emptySpanXL="4" emptySpanL="4" emptySpanM="4" emptySpanS="0"
+                columnsXL="1" columnsL="1" columnsM="1">
+
+                <form:content>
+
+                    <Label id = "label1" text="Cinema ID" required="true"/>
+                    <Input id="cinemaIDInput"/>
+
+                    <Label id = "label2" text="Name" required="true"/>
+                    <Input id="cinemaNameInput"/>
+
+                    <Label id = "label3" text="City"/>
+                    <Input id="cinemaCityInput"/>
+
+                    <Label id = "label4" text="Address"/>
+                    <Input id="cinemaAddressInput"/>
+
+                    <Label id = "label5" text="Phone"/>
+                    <Input id="cinemaPhoneInput"/>
+
+                </form:content>
+            </form:SimpleForm>
+        </content>
+
+        <beginButton>
+            <Button id="createUpd" text="Create" press="onCreateNewCinema"/>
+        </beginButton>
+
+        <endButton>
+            <Button  id="cancelUpd" text="Cancel" press="onCancelCreate"/>
+        </endButton>
+
+    </Dialog>
+
+</c:FragmentDefinition>

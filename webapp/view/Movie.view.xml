@@ -1,0 +1,65 @@
+<mvc:View controllerName="cinemaui5.controller.Movie"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="pages" title="{i18n>title}">
+      <Table id="_IDGenMovieTable"
+    items="{
+        path: 'MovieDataModel>/'
+    }">
+
+    <headerToolbar>
+        <OverflowToolbar id="_IDGenOverflowToolbarMC">
+            <Title id="_IDGenTitleMC" text="Movies" level="H2"/>
+            <ToolbarSpacer id="_IDGenToolbarSpacerMC" />
+            <Button id="_IDGenButtonMC" text="Open Dialog" press="onOpenPressed"/>
+        </OverflowToolbar>
+    </headerToolbar>
+
+    <columns>
+
+        <Column id="_IDGenColumnMovieID">
+            <Text id="_IDGenTextMovieID" text="Movie ID" />
+        </Column>
+
+        <Column id="_IDGenColumnCinemaID">
+            <Text id="_IDGenTextCinemaID" text="Cinema ID" />
+        </Column>
+
+        <Column id="_IDGenColumnTitle">
+            <Text id="_IDGenTextTitle" text="Title" />
+        </Column>
+
+        <Column id="_IDGenColumnGenre">
+            <Text id="_IDGenTextGenre" text="Genre" />
+        </Column>
+
+        <Column id="_IDGenColumnYear">
+            <Text id="_IDGenTextYear" text="Release Year" />
+        </Column>
+
+        <Column id="_IDGenColumnDuration">
+            <Text id="_IDGenTextDuration" text="Duration (min)" />
+        </Column>
+
+        <Column id="_IDGenColumnImageURL">
+            <Text id="_IDGenTextImageURL" text="Image URL" />
+        </Column>
+    </columns>
+
+    <items>
+        <ColumnListItem id="_IDGenColumnListItemMC" vAlign="Middle" type="Navigation">
+            <cells>
+                <Text id="_IDGenCellMovieID" text="{MovieDataModel>MovieID}" wrapping="false"/>
+                <Text id="_IDGenCellCinemaID" text="{MovieDataModel>CinemaID}" />
+                <Text id="_IDGenCellTitle" text="{MovieDataModel>Title}" />
+                <Text id="_IDGenCellGenre" text="{MovieDataModel>Genre}" />
+                <Text id="_IDGenCellYear" text="{MovieDataModel>YearRel}" />
+                <Text id="_IDGenCellDuration" text="{MovieDataModel>Duration}" />
+                <Text id="_IDGenCellImageURL" text="{MovieDataModel>ImageUrl}" />
+            </cells>
+        </ColumnListItem>
+    </items>
+
+</Table>
+    </Page>
+</mvc:View>

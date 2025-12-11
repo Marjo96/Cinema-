@@ -1,0 +1,39 @@
+<c:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:c="sap.ui.core"
+    xmlns:form="sap.ui.layout.form"
+>
+ <Dialog id=".deleteDialog" title="Delete Cinema" draggable="true" resizable="true">
+        <content>
+            <form:SimpleForm id="deleteFormDialog">
+                <form:content>
+
+                    <Label id="labelCinemaID" text="Cinema ID"/>
+                    <Input id="cinemaIDInput1" editable="false"/>
+
+                    <Label id="labelName" text="Name"/>
+                    <Input id="cinemaNameInput1" editable="true"/>
+
+                    <Label id="labelCity" text="City"/>
+                    <Input id="cinemaCityInput1" editable="true"/>
+
+                    <Label id="labelAddress" text="Address"/>
+                    <Input id="cinemaAddressInput1" editable="true"/>
+
+                    <Label id="labelPhone" text="Phone"/>
+                    <Input id="cinemaPhoneInput1" editable="true"/>
+
+                </form:content>
+            </form:SimpleForm>
+        </content>
+
+        <beginButton>
+            <Button id="btnSavedelete" text="Delete" press="ondeleteRecord"/>
+        </beginButton>
+
+        <endButton>
+            <Button id="btnCanceldelete" text="Cancel" press="onCancelRecord"/>
+        </endButton>
+
+    </Dialog>
+</c:FragmentDefinition>

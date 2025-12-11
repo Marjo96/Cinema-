@@ -1,0 +1,39 @@
+<c:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:c="sap.ui.core"
+    xmlns:form="sap.ui.layout.form"
+>
+ <Dialog id="updateDialog" title="Update Cinema" draggable="true" resizable="true">
+        <content>
+            <form:SimpleForm id="updateFormDialog">
+                <form:content>
+
+                    <Label id="labelUpdCinemaID" text="Cinema ID"/>
+                    <Input id="cinemaIDInputUpd" editable="false"/>
+
+                    <Label id="labelUpdName" text="Name"/>
+                    <Input id="cinemaNameInputUpd" editable="true"/>
+
+                    <Label id="labelUpdCity" text="City"/>
+                    <Input id="cinemaCityInputUpd" editable="true"/>
+
+                    <Label id="labelUpdAddress" text="Address"/>
+                    <Input id="cinemaAddressInputUpd" editable="true"/>
+
+                    <Label id="labelUpdPhone" text="Phone"/>
+                    <Input id="cinemaPhoneInputUpd" editable="true"/>
+
+                </form:content>
+            </form:SimpleForm>
+        </content>
+
+        <beginButton>
+            <Button id="btnSaveUpdate" text="Update" press="onUpdateRecord"/>
+        </beginButton>
+
+        <endButton>
+            <Button id="btnCancelUpdate" text="Cancel" press="onCancelRecord"/>
+        </endButton>
+
+    </Dialog>
+</c:FragmentDefinition>

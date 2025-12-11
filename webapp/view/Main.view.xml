@@ -1,0 +1,78 @@
+<mvc:View controllerName="cinemaui5.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+ <Table id="_IDGenCinemaTable"
+    mode="SingleSelectLeft"
+     selectionChange=".onSelectRow"
+            items="{
+                path: 'CinemaDataModel>/',
+                sorter: { path: 'CinemaID' }
+            }">
+    <headerToolbar>
+       <OverflowToolbar id="_IDGenCinemaToolbar">
+            <Title id="_IDGenCinemaTitle" text="Cinema List" level="H2"/>
+           <ToolbarSpacer id="_IDGenToolbarSpacer"/>
+          <Input  
+                        id="inpCinemaIDFilter"
+                        placeholder="Cinema ID"
+                        width="150px"
+                        liveChange=".onFilterTable"
+                    />
+
+                    <Input  
+                        id="inpCinemaNameFilter"
+                        placeholder="Cinema Name"
+                        width="150px"
+                        liveChange=".onFilterTable"
+                    />
+
+                    <Button id="btnCreate" text="Create" press=".onAddNewRecord"/>
+                    <Button id="btnUpdate" text="Update" press=".onUpdate"/>
+                    <Button id="btnDelete" text="Delete" press=".onDelete" type="Reject"/>
+        </OverflowToolbar>
+    </headerToolbar>
+
+    <columns>
+        <Column id="_IDGenColCinemaID">
+                    <Text id="_IDGenTxtCinemaID" text="{i18n>CinemaID}" />
+                </Column>
+
+                <Column id="_IDGenColName">
+                    <Text id="_IDGenTxtName" text="{i18n>Name}" />
+                </Column>
+
+                <Column id="_IDGenColCity">
+                    <Text id="_IDGenTxtCity" text="City" />
+                </Column>
+
+                <Column id="_IDGenColAddress">
+                    <Text id="_IDGenTxtAddress" text="Address" />
+                </Column>
+
+                <Column id="_IDGenColPhone">
+                    <Text id="_IDGenTxtPhone" text="Phone" />
+                </Column>
+    </columns>
+
+     <items>
+                <ColumnListItem
+                    id="CinemaListItem"
+                    type="Navigation"
+                    press=".onListItemPress">
+
+                    <cells>
+                        <Text id="cellID"      text="{CinemaDataModel>CinemaID}"/>
+                        <Text id="cellName"    text="{CinemaDataModel>Name}"/>
+                        <Text id="cellCity"    text="{CinemaDataModel>City}"/>
+                        <Text id="cellAddr"    text="{CinemaDataModel>Address}"/>
+                        <Text id="cellPhone"   text="{CinemaDataModel>Phone}"/>
+                    </cells>
+
+                </ColumnListItem>
+            </items>
+
+
+</Table>
+    </Page>
+</mvc:View>
